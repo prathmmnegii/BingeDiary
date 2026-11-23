@@ -81,6 +81,7 @@ const startServer = async () => {
 
     app.listen(
       PORT,
+      "127.0.0.1",
       () => {
         console.log(
           `Binge Diary API running on port ${PORT}`
